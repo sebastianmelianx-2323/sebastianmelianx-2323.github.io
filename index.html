@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sebastián Melián · Portafolio</title>
+  <meta name="description" content="Portafolio de Sebastián Melián, estudiante de Ingeniería en Informática y Computación en Concepción, Chile.">
+
+  <!-- Tipografía de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ========== CABECERA / MENÚ ========== -->
+  <header class="header">
+    <nav class="nav contenedor">
+      <a href="#inicio" class="logo">SM<span>.</span></a>
+
+      <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="menu">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#trayectoria">Trayectoria</a></li>
+        <li><a href="#contacto" class="btn btn-pequeno">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO (lo primero que se ve) ========== -->
+    <section id="inicio" class="hero contenedor">
+      <p class="saludo">👋 Hola, soy</p>
+      <h1>Sebastián Melián</h1>
+      <h2 class="rol">Estudiante de Ingeniería en Informática y Computación</h2>
+      <p class="intro">
+        Me enfoco en el desarrollo de soluciones tecnológicas, la gestión de datos
+        y las arquitecturas en la nube. Hoy busco mi <strong>práctica profesional</strong>
+        para aportar en equipos de desarrollo y gestión TI.
+      </p>
+      <p class="ubicacion">📍 Concepción, Chile</p>
+      <div class="hero-botones">
+        <a href="#proyectos" class="btn">Ver mis proyectos</a>
+        <a href="#contacto" class="btn btn-secundario">Hablemos</a>
+      </div>
+    </section>
+
+    <!-- ========== SOBRE MÍ ========== -->
+    <section id="sobre-mi" class="seccion contenedor">
+      <h2 class="titulo-seccion">Sobre mí</h2>
+      <div class="sobre-mi-grid">
+        <div class="avatar" aria-hidden="true">SM</div>
+        <div>
+          <p>
+            Estudio Ingeniería (e) en Informática y Computación en el Instituto Profesional
+            Virginio Gómez. Me caracterizo por mi capacidad analítica, mi adaptabilidad
+            técnica y mi compromiso con el aprendizaje continuo.
+          </p>
+          <p>
+            Fuera de lo académico me interesan la ciberseguridad y la Inteligencia Artificial
+            aplicada a la ingeniería. También disfruto la mecánica de precisión de bicicletas
+            de montaña (MTB) y la automatización de procesos en agricultura sostenible a pequeña escala.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HABILIDADES ========== -->
+    <section id="habilidades" class="seccion contenedor">
+      <h2 class="titulo-seccion">Habilidades</h2>
+      <div class="grupos-habilidades">
+
+        <div class="grupo">
+          <h3>💻 Desarrollo web e interfaces</h3>
+          <ul class="habilidades">
+            <li>JavaScript</li>
+            <li>Nuxt.js</li>
+            <li>HTML y CSS</li>
+            <li>Visual C#</li>
+          </ul>
+        </div>
+
+        <div class="grupo">
+          <h3>🗄️ Bases de datos</h3>
+          <ul class="habilidades">
+            <li>SQL Server</li>
+            <li>SSIS</li>
+            <li>Modelado de datos</li>
+            <li>ETL</li>
+          </ul>
+        </div>
+
+        <div class="grupo">
+          <h3>☁️ Infraestructura y cloud</h3>
+          <ul class="habilidades">
+            <li>AWS</li>
+            <li>IBM Cloud</li>
+          </ul>
+        </div>
+
+        <div class="grupo">
+          <h3>🛠️ Herramientas</h3>
+          <ul class="habilidades">
+            <li>Microsoft Office</li>
+            <li>Claude Code</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== PROYECTOS ========== -->
+    <section id="proyectos" class="seccion contenedor">
+      <h2 class="titulo-seccion">Proyectos</h2>
+      <div class="proyectos">
+
+        <article class="tarjeta">
+          <div class="tarjeta-imagen" style="--color: #14b8a6;">🏃</div>
+          <div class="tarjeta-cuerpo">
+            <h3>Análisis de alto rendimiento</h3>
+            <p>Estudio técnico sobre la aplicación de analítica de datos en el deporte, usando infraestructura en la nube para procesar la información.</p>
+            <ul class="etiquetas"><li>Analítica de datos</li><li>Cloud</li></ul>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="tarjeta-imagen" style="--color: #ec4899;">🔄</div>
+          <div class="tarjeta-cuerpo">
+            <h3>Arquitectura de datos</h3>
+            <p>Implementación de flujos ETL (extracción, transformación y carga) para integrar sistemas de información empresarial.</p>
+            <ul class="etiquetas"><li>ETL</li><li>SQL Server</li><li>SSIS</li></ul>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="tarjeta-imagen" style="--color: #6366f1;">🚀</div>
+          <div class="tarjeta-cuerpo">
+            <h3>Este portafolio</h3>
+            <p>Mi primera landing, hecha con HTML, CSS y JavaScript mientras aprendo a desarrollar con Claude Code.</p>
+            <ul class="etiquetas"><li>HTML</li><li>CSS</li><li>JS</li></ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========== TRAYECTORIA (formación y experiencia) ========== -->
+    <section id="trayectoria" class="seccion contenedor">
+      <h2 class="titulo-seccion">Trayectoria</h2>
+      <div class="trayectoria-grid">
+
+        <div>
+          <h3 class="subtitulo">🎓 Formación</h3>
+          <ul class="linea-tiempo">
+            <li>
+              <span class="fecha">2022 – Presente</span>
+              <h4>Ingeniería (e) en Informática y Computación</h4>
+              <p>Instituto Profesional Virginio Gómez (IPVG)</p>
+            </li>
+            <li>
+              <span class="fecha">2020</span>
+              <h4>Enseñanza Media</h4>
+              <p>Colegio Alicante de Maipú</p>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="subtitulo">💼 Experiencia complementaria</h3>
+          <ul class="linea-tiempo">
+            <li>
+              <span class="fecha">Sep 2021 – Oct 2021</span>
+              <h4>Ayudante de mecánico</h4>
+              <p>Banco de Bicicletas (Santiago). Organización de inventario y resolución de problemas mecánicos complejos.</p>
+            </li>
+            <li>
+              <span class="fecha">May 2021 – Sep 2021</span>
+              <h4>Garzón / Atención al cliente</h4>
+              <p>Salón de Eventos H&amp;A. Trabajo bajo presión, en equipo y con comunicación directa con clientes.</p>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== CONTACTO ========== -->
+    <section id="contacto" class="seccion contenedor contacto">
+      <h2 class="titulo-seccion">¿Trabajamos juntos?</h2>
+      <p>Estoy buscando mi práctica profesional. Escríbeme y te respondo lo antes posible.</p>
+      <a href="mailto:sebastianmelianx@gmail.com" class="btn">sebastianmelianx@gmail.com</a>
+      <ul class="redes">
+        <li><a href="https://github.com/sebastianmelianx-2323" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/sebasti%C3%A1n-meli%C3%A1n-827624419/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- ========== PIE DE PÁGINA ========== -->
+  <footer class="footer">
+    <p>© <span id="anio"></span> Sebastián Melián · Hecho con ❤️ y Claude Code</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
