@@ -3,8 +3,8 @@
   "configurations": [
     {
       "name": "portafolio",
-      "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "5500"],
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": ["-c", "cd \"/Users/mac/Library/Application Support/Claude/scratch-workspaces/679620a5-e741-4a53-a124-d59fb6a8c830/ebcd0ce6-2c67-4293-8259-e606367f27e7/scratch-2026-12-01-ae6748/vista\" && exec python3 -m http.server 5500"],
       "port": 5500
     }
   ]

@@ -232,6 +232,11 @@ ul { list-style: none; }
 .enlace { color: var(--acento); font-weight: 700; }
 .enlace:hover { text-decoration: underline; }
 
+.tarjeta-enlaces { display: flex; gap: 18px; align-items: center; }
+.enlace-codigo { color: var(--texto-suave); font-weight: 500; }
+.enlace-codigo::before { content: "</> "; }
+.enlace-codigo:hover { color: var(--texto); }
+
 /* Trayectoria (línea de tiempo) */
 .trayectoria-grid {
   display: grid;
