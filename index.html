@@ -94,6 +94,7 @@
           <h3>🗄️ Bases de datos</h3>
           <ul class="habilidades">
             <li>SQL Server</li>
+            <li>PostgreSQL</li>
             <li>SQLite</li>
             <li>Python</li>
             <li>SSIS</li>
@@ -103,10 +104,23 @@
         </div>
 
         <div class="grupo">
+          <h3>⚙️ Backend</h3>
+          <ul class="habilidades">
+            <li>FastAPI</li>
+            <li>APIs REST</li>
+            <li>Autenticación JWT</li>
+            <li>SQLAlchemy</li>
+            <li>Pruebas con pytest</li>
+          </ul>
+        </div>
+
+        <div class="grupo">
           <h3>☁️ Infraestructura y cloud</h3>
           <ul class="habilidades">
             <li>AWS</li>
             <li>IBM Cloud</li>
+            <li>Docker</li>
+            <li>GitHub Actions (CI/CD)</li>
           </ul>
         </div>
 
@@ -125,6 +139,19 @@
     <section id="proyectos" class="seccion contenedor">
       <h2 class="titulo-seccion">Proyectos</h2>
       <div class="proyectos">
+
+        <article class="tarjeta">
+          <div class="tarjeta-imagen" style="--color: #059669;">🔧</div>
+          <div class="tarjeta-cuerpo">
+            <h3>API de reservas · Full stack</h3>
+            <p>Backend del taller MTB: API REST con reglas de negocio, login con JWT y panel de administración con agenda, calendario de cupos y estadísticas. Pruebas automáticas en SQLite y PostgreSQL.</p>
+            <ul class="etiquetas"><li>FastAPI</li><li>PostgreSQL</li><li>JWT</li><li>Docker</li><li>pytest</li></ul>
+            <div class="tarjeta-enlaces">
+              <a href="https://github.com/sebastianmelianx-2323/reservas-api#readme" target="_blank" rel="noopener" class="enlace">Ver proyecto →</a>
+              <a href="https://github.com/sebastianmelianx-2323/reservas-api/tree/main/app" target="_blank" rel="noopener" class="enlace-codigo">Código</a>
+            </div>
+          </div>
+        </article>
 
         <article class="tarjeta">
           <div class="tarjeta-imagen" style="--color: #14b8a6;">📊</div>
@@ -182,7 +209,7 @@
           <div class="tarjeta-imagen" style="--color: #ea580c;">🚵</div>
           <div class="tarjeta-cuerpo">
             <h3>Landing taller MTB</h3>
-            <p>Sitio para un taller de bicicletas ficticio: servicios, planes y formulario de reserva con validación.</p>
+            <p>Sitio para un taller de bicicletas ficticio: servicios, planes y formulario de reserva validado, conectable a la API de reservas.</p>
             <ul class="etiquetas"><li>HTML</li><li>CSS</li><li>JS</li><li>Responsive</li></ul>
             <div class="tarjeta-enlaces">
               <a href="https://sebastianmelianx-2323.github.io/taller-mtb/" target="_blank" rel="noopener" class="enlace">Ver demo →</a>
